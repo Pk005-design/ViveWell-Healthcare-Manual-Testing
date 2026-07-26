@@ -8,8 +8,10 @@ Comprehensive manual testing portfolio for a healthcare diagnostic application, 
 
 2) Rozzo-Food-Delivery-Manual-Testing
 Description:
+Comprehensive manual testing portfolio for a food-delivery system covering admin, vendor, user and delivery flows.
 
 UPLOAD STEPS
+1. Extract this ZIP.
 2. Open GitHub and click New repository.
 3. Enter the exact repository name shown above.
 4. Select Public and create the repository.
