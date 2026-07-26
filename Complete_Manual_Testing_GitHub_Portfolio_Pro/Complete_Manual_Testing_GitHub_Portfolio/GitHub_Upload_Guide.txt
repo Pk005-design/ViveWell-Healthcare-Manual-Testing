@@ -1,0 +1,31 @@
+GITHUB UPLOAD GUIDE
+
+Create these two PUBLIC repositories:
+
+1) ViveWell-Healthcare-Manual-Testing
+Description:
+Comprehensive manual testing portfolio for a healthcare diagnostic application, including test plan, scenarios, test cases, test data, defects, RTM and execution summary.
+
+2) Rozzo-Food-Delivery-Manual-Testing
+Description:
+
+UPLOAD STEPS
+2. Open GitHub and click New repository.
+3. Enter the exact repository name shown above.
+4. Select Public and create the repository.
+5. Click Add file > Upload files.
+6. Upload README.md and the Excel workbook from the matching folder.
+7. Commit message: Added complete manual testing portfolio documentation
+8. Add repository topics:
+   manual-testing, software-testing, qa, test-cases, test-scenarios, bug-report, rtm, testing-portfolio
+9. Pin both repositories on your GitHub profile.
+
+DO NOT UPLOAD
+- Company credentials
+- Private/staging URLs
+- Customer/patient details
+- Confidential screenshots
+- Internal company documents without permission
+
+INTERVIEW LINE
+“I documented my manual testing work on GitHub. It includes the test plan, detailed scenarios, mapped test cases, test data, defects, RTM and an execution summary. I excluded all confidential project information.”
